@@ -1,0 +1,67 @@
+/* Reset body */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.7;
+}
+
+header {
+    background-color: black;
+    color: aliceblue;
+    padding: 1px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+.menu li {
+    position: relative;
+    margin-left: 20px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: aliceblue;
+    padding: 5px 10px;
+}
+
+.tion {
+    margin-top: 30px;
+}
+
+.ack {
+    background-color: rgb(228, 228, 218);
+}
+
+.kac {
+    text-align: center;
+    color: rgb(25, 131, 201);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+}
+
+.ail {
+    text-align: center;
+    font-family: monospace;
+    font-weight: bold;
+    color: rgb(25, 131, 201);
+    margin-bottom: 10px;
+}
+/* section */

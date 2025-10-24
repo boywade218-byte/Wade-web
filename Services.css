@@ -1,0 +1,330 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+}
+
+body {
+    line-height: 1.8;
+}
+
+header {
+    background-image: url("ASSET/picture/Chic and Casual November Wardrobe 10 Outfit Inspirations.jpeg");
+    padding: 5%; 
+    padding-bottom: 400px; 
+    background-size: cover;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.5em;
+    color: white;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+}
+
+.menu li {
+    position: relative;
+    margin-left: 20px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;   
+}
+
+.era {
+    text-align: center;
+    margin-top: 20%;
+    margin-bottom: 10px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.ere {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+.ect {
+    margin-top: 30px;
+    line-height: 1.5;
+}
+
+.our {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 20px;
+}
+
+.doe {
+    display: grid;
+    grid-template-columns: repeat(4,2fr);
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.dio {
+    margin-top: 20px;
+    margin-left: 20px;
+    text-align: center;
+    transition: transform 0.5s ease;
+}
+
+.dio:hover {
+    transform: scale(1.08);
+}
+
+.dio img {
+    width: 90%;
+    height: auto;
+    border-radius: 4px;
+}
+
+h5 {
+    text-align: center;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 10px;
+}
+
+p {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+.btn {
+    background-color: rgb(32, 129, 173);
+    padding: 10px;
+    border: none;
+    border-radius: 13px;
+    margin-left: 100px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.btn:hover {
+    background-color: rgb(20, 100, 138);
+}
+.bg-color {
+    background-color: rgb(208, 218, 214);
+    line-height: 2.1;
+    margin-bottom: 50px;
+}
+
+.text {
+    text-align: center;
+    padding: 3px 5px;
+}
+
+.one {
+    color: rgb(11, 160, 197);
+    font-family: monospace;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.page {
+    color: #201e1e;
+    font-size: 1.5em;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.seoul{
+    background-color: rgb(235, 245, 245);
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgb(248, 244, 244);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.seoul img {
+    width: 40%;
+    height: auto;
+    border-radius: 1210px;
+}
+
+.tse, .pg  {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-bottom: 30px;
+}
+
+.tre {
+    font-family: monospace;
+    font-weight: bold;
+    cursor: copy;
+}
+
+.tse a {
+    color: rgb(35, 77, 168);
+    text-decoration: none;
+    font-weight: bold
+}
+
+.bg-colors {
+    font-size: 2.1;
+    margin-bottom: 50px;
+}
+
+.texts {
+    text-align: center;
+    padding: 4px 6px;
+}
+
+.ones {
+    color: rgb(11, 160, 197);
+    font-family: monospace;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.pages {
+    color: #201e1e;
+    font-size: 1.5em;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 20px;
+}
+
+.containers {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.seouls {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.seouls img {
+    width: 100%;
+    height: auto;
+    border-radius: 2px;
+}
+
+.pgs a {
+    text-decoration: none;
+    color: hsl(207, 85%, 61%);
+    padding: 10px 10px;
+    font-family: monospace;
+}
+
+.pgs a:hover {
+    color: #201e1e;
+}
+
+.tres {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.btn {
+    background-color: hsl(214, 66%, 63%);
+    padding: 9px;
+    border: none;
+    font-size: large;
+    margin-right: 100px;
+}
+
+.btn a {
+    text-decoration: none;
+    color: white;
+}
+
+.bottom {
+    line-height: 1.0;
+    background-color: black;
+    color: rgb(241, 239, 237);
+    padding: 4%;
+    justify-content: space-between;
+}
+
+.yoot {
+    font-size: 1.9;
+}
+
+.yoot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heading {
+    display: flex;
+    position: relative;
+    margin-left: 30px;
+    margin-bottom: 40px;
+}
+
+.tile {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 10px;
+    margin-left: 30px;
+    
+}
+
+.social-icon {
+    display: flex;
+    border: none;
+}
+
+.social-icon a img {
+    width: 50px;
+    height: auto;
+    border-radius: 70px;
+    margin-top: 70px;
+    margin-left: 30px
+}
+
+.unstyle {
+    list-style: none;
+    display: block;
+}
+
+.unstyle li {
+    position: relative;
+    margin-top: 40px;
+    margin-left: 30px;
+}
+
+.unstyle li a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.fila {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.fila img {
+    width: 1%;
+    height: auto;
+    border-radius: 15px;
+}
